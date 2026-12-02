@@ -5,9 +5,9 @@
 namespace speechRecognizer {
 
     export enum Command {
-        //% block="Licht an"
+        //% block="Turn on the light"
         LightOn = 1,
-        //% block="Licht aus"
+        //% block="Turn off the light"
         LightOff = 2,
         //% block="Musik abspielen"
         PlayMusic = 3,
