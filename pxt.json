@@ -1,13 +1,13 @@
 {
-    "name": "speech-recognizer",
+    "name": "line-follower",
     "version": "1.0.0",
-    "description": "Grove Speech Recognizer für den Calliope mini",
+    "description": "Grove Line Finder für den Calliope mini",
     "dependencies": {
         "core": "*"
     },
     "files": [
         "README.md",
-        "custom.ts"
+        "main.ts"
     ],
     "supportedTargets": [
         "calliopemini"
