@@ -1,17 +1,16 @@
 {
-    "name": "Voice-recognizer",
-    "version": "0.0.1",
-    "description": "A Microsoft MakeCode package for Seeed Studio Grove module",
-    "license": "MIT",
+    "name": "speech-recognizer",
+    "version": "1.0.0",
+    "description": "Grove Speech Recognizer für den Calliope mini",
     "dependencies": {
         "core": "*"
     },
     "files": [
         "README.md",
-        "main.ts"
+        "custom.ts"
     ],
-    "testFiles": [
-        "test.ts"
+    "supportedTargets": [
+        "calliopemini"
     ],
     "public": true
 }
