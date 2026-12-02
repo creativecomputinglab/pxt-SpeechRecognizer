@@ -1,12 +1,12 @@
 /*
  * test.ts
- * Driver for voice recognizer.
- *  
+ * Test for Grove Speech Recognizer (Calliope mini V3).
+ *
  * Copyright (c) 2018 Seeed Technology Co., Ltd.
  * Website    : www.seeed.cc
  * Author     : downey
  * Create Time: sep. 2018
- * Change Log :
+ * Change Log : adapted for Calliope mini V3 (speech recognizer, C16/C17)
  *
  * The MIT License (MIT)
  *
@@ -28,10 +28,12 @@
  * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
  * THE SOFTWARE.
  */
-grovevoicerecognizer.createVoiceRecognizer(SerialPin.P14, SerialPin.P0)
+speechRecognizer.init(SerialPin.C17, SerialPin.C16)
+
+speechRecognizer.onCommand(speechRecognizer.Command.LightOff, function () {
+    basic.showIcon(IconNames.Heart)
+})
+
 basic.forever(function () {
 
-})
-grovevoicerecognizer.startListenVoiceRecognizer(VoiceType.Turn_off_the_light, function () {
-    basic.showIcon(IconNames.Heart)
 })
